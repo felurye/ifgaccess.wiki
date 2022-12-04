@@ -13,4 +13,9 @@ cd ifgaccess
 docker-compose up --build -d
 ```
 
+Para iniciar o sistema _Web_, digite no seu navegador de Internet:
+```
+http://localhost:80
+```
+
 Para mais informações de como usar o sistema, clique [aqui]().
