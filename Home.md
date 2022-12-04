@@ -2,4 +2,7 @@
 
 * [Requisitos de _software_]().
 
+* [Como clonar e rodar projeto]().
+
+* [Arquitetura]().
 
