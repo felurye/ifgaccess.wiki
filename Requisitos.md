@@ -1,4 +1,4 @@
-# Requisitos do _software_
+## Requisitos do _software_
 
 IFGAccess foi testado com os seguintes _softwares_:
 
