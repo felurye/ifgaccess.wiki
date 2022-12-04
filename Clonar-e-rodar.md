@@ -11,3 +11,5 @@ Entre na pasta do projeto e rode o _docker compose_:
 ```
 docker-compose up --build -d
 ```
+
+Para mais informações de como usar o sistema, clique [aqui]().
