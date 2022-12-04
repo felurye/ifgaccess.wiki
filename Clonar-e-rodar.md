@@ -9,6 +9,7 @@ git clone ~/https://github.com/felurye/ifgaccess.git
 Entre na pasta do projeto e rode o _docker compose_:
 
 ```
+cd ifgaccess
 docker-compose up --build -d
 ```
 
