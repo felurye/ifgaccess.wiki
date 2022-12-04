@@ -4,5 +4,4 @@
 
 * [Como clonar e rodar projeto]().
 
-* [Arquitetura]().
-
+* [Arquitetura do Protótipo]().
