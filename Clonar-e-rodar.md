@@ -1,0 +1,13 @@
+## Clonar e rodar o projeto
+
+Primeiro, faça o clone do projeto. Em um terminal de preferência, digite:
+
+```
+git clone ~/https://github.com/felurye/ifgaccess.git
+```
+
+Entre na pasta do projeto e rode o _docker compose_:
+
+```
+docker-compose up --build -d
+```
