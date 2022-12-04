@@ -8,4 +8,4 @@ IFGAccess foi testado com os seguintes _softwares_:
 * Git
 * Docker
 
-Para clonar e rodar o projeto, clique [aqui]().
+Para clonar e rodar o projeto, clique [aqui](https://github.com/felurye/ifgaccess/wiki/Clonar-e-rodar).
