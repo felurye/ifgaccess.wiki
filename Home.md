@@ -1,4 +1,4 @@
-# IFGAccess — Wiki
+# IFGAccess - Wiki
 
 Bem-vindo(a) à documentação técnica do IFGAccess, um sistema Web de controle de acesso via RFID com microcontrolador ESP8266, desenvolvido no Instituto Federal de Goiás (IFG).
 
