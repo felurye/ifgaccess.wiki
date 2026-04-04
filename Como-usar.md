@@ -44,7 +44,7 @@ Caso não tenha o protótipo físico disponível, é possível simular as leitur
 
 Faça um POST para:
 ```
-http://localhost/func/createAccess.php
+http://localhost/api/access.php
 ```
 
 Com o body em `x-www-form-urlencoded`:

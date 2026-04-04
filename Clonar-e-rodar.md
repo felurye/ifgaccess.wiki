@@ -42,7 +42,7 @@ const char* password = "SENHA_DA_REDE";
 postData = "tagResult=" + tagResult + "&room=S405"; // substitua S405 pelo ID da sala
 
 // Linha 70: IP do servidor onde o IFGAccess está rodando
-http.begin(wifiClient, "http://192.168.X.X/func/createAccess.php");
+http.begin(wifiClient, "http://192.168.X.X/api/access.php");
 ```
 
 > **Dica:** Use `ipconfig` (Windows) ou `ip addr` (Linux/macOS) para descobrir o IP da máquina que está rodando o Docker na sua rede local.

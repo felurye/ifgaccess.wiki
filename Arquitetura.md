@@ -11,7 +11,7 @@ O sistema é composto por dois subsistemas que se comunicam via HTTP:
 ```
 +----------------------+        HTTP POST         +------------------------+
 |  ESP8266 (NodeMCU)   |  --------------------->  |  Servidor Web (PHP)    |
-|  + Leitor MFRC522    |  /func/createAccess.php   |  Apache + MySQL        |
+|  + Leitor MFRC522    |  /api/access.php          |  Apache + MySQL        |
 |  + Display LCD 16x2  |  <---------------------  |  Docker Container      |
 +----------------------+  Checkin / Checkout /     +------------------------+
                           Wait for another user
@@ -34,7 +34,7 @@ O sistema é composto por dois subsistemas que se comunicam via HTTP:
 ESP8266 lê tag RFID
         │
         ▼
-POST /func/createAccess.php
+POST /api/access.php
   tagResult=<UID>
   room=<sala>
         │
@@ -118,18 +118,27 @@ ifgaccess/
 │   ├── diagrama-de-atividade.drawio      # Diagrama de atividade
 │   └── monografia.pdf                    # Monografia acadêmica do projeto
 ├── src/
-│   ├── func/
-│   │   ├── createAccess.php              # Endpoint do ESP8266 (checkin/checkout)
-│   │   ├── createUser.php                # Ação de cadastro de usuário
-│   │   ├── editUser.php                  # Ação de edição de usuário
-│   │   ├── database.php                  # Classe Database (PDO)
-│   │   └── getTag.php                    # Retorna dados do usuário por tag
+│   ├── api/
+│   │   ├── access.php                    # Endpoint do ESP8266 (checkin/checkout)
+│   │   ├── last-tag.php                  # Retorna a última tag lida
+│   │   ├── tag-data.php                  # Retorna dados do usuário por tag (HTML parcial)
+│   │   └── save-tag.php                  # Salva a última tag lida
+│   ├── inc/
+│   │   ├── head.html                     # Head HTML compartilhado
+│   │   └── navbar.php                    # Barra de navegação
+│   ├── lib/
+│   │   ├── Auth.php                      # Autenticação e controle de sessão
+│   │   ├── Database.php                  # Classe Database (PDO)
+│   │   └── Tag.php                       # Leitura e gravação da última tag
 │   ├── index.php                         # Página inicial
+│   ├── login.php                         # Página de login
+│   ├── logout.php                        # Encerra a sessão
 │   ├── users.php                         # Lista de usuários
 │   ├── access.php                        # Histórico de acessos
-│   ├── createUser.php                    # Formulário de cadastro
-│   ├── readTag.php                       # Consulta de tag em tempo real
-│   └── tagContainer.php                  # Arquivo temporário com a última tag lida
+│   ├── create-user.php                   # Formulário de cadastro de usuário
+│   ├── edit-user.php                     # Formulário de edição de usuário
+│   ├── delete-user.php                   # Confirmação de exclusão de usuário
+│   └── read-tag.php                      # Consulta de tag em tempo real
 ├── dockerfile                            # Imagem PHP 7.4 + Apache + PDO
 └── docker-compose.yml                    # Orquestração PHP + MySQL
 ```
